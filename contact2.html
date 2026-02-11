@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Wisdoms website</title>
+    <link rel="stylesheet" href="reset.css" media="all">
+    <link rel="stylesheet" href="styles.css" media="screen">
+    <link rel="stylesheet" href="layout.css" media="screen">
+    <link rel="stylesheet" href="print.css" media="print">
+    <script src="untitled-3.js" defer></script>
+    <script src="tny_timer.js" defer></script>
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="misc.html">Misc</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="contact-info">
+            <h2>Contact Information</h2>
+            <p>Feel free to get in touch with us using the following contact information:</p>
+            <p>Wisdom Nkwocha</p>
+            <p>145-66 225 Street</p>
+            <p>Phone: 347-990-6265</p>
+            <p>Email: Wnkwocha@gmail.com</p>
+        </section>
+
+        <section id="contact-form">
+            <h2>Contact Form</h2>
+            <p>If you have any inquiries or feedback, please fill out the form below:</p>
+            <form action="https://bsuacad.buffalostate.edu/~nageles/form.php" method="post">
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required><br>
+
+                    <label for="phone">Phone:</label><br>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Message</legend>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" required></textarea><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+                    <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                    <label for="subscribe">Subscribe to newsletter</label><br>
+
+                    <input type="radio" id="contact-method-email" name="contact-method" value="email">
+                    <label for="contact-method-email">Contact via Email</label><br>
+
+                    <input type="radio" id="contact-method-phone" name="contact-method" value="phone">
+                    <label for="contact-method-phone">Contact via Phone</label><br>
+
+                    <label for="priority">Priority:</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select><br>
+
+                    <label for="comments">Additional Comments:</label><br>
+                    <textarea id="comments" name="comments" rows="4"></textarea>
+                </fieldset>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Wisdom Nkwocha. All rights reserved.</p>
+            <div class="social-media-icons">
+                <!-- Add your social media icons here -->
+                <!-- Example: -->
+                <a href="#" class="icon-instagram"></a>
+            </div>
+        </div>
+    </footer>
+
+    </footer>
+
+</body>
+
+</html>
